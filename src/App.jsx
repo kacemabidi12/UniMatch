@@ -9,6 +9,8 @@ import UniversityPortal from './pages/UniversityPortal';
 import CompanyPortal from './pages/CompanyPortal';
 import About from './pages/About';
 import Contact from './pages/Contact';
+import Info from './pages/Info';
+import Catalog from './pages/Catalog';
 import ForgotPassword from './pages/ForgotPassword';
 import Opportunities from './pages/Opportunities';
 import OpportunityDetail from './pages/OpportunityDetail';
@@ -33,6 +35,8 @@ const App = () => {
   <Route path="/forgot-password" element={<ForgotPassword />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/info" element={<Info />} />
+        <Route path="/catalog" element={<Catalog />} />
       </Routes>
     </Router>
   );

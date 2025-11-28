@@ -29,12 +29,12 @@ const Navbar = () => {
             <GraduationCap size={28} className="text-danger" />
             <span className="fw-bold fs-4 text-dark">UniMatch</span>
           </Link>
-          <div className="d-flex gap-3">
+            <div className="d-flex gap-3">
             <Link to="/" className="text-dark text-decoration-none fw-medium">Home</Link>
             <Link to="/about" className="text-dark text-decoration-none fw-medium">About</Link>
             <Link to="/contact" className="text-dark text-decoration-none fw-medium">Contact</Link>
-            <a href="/info" className="text-dark text-decoration-none fw-medium">Info/FAQ</a>
-            <a href="/catalog" className="text-dark text-decoration-none fw-medium">Catalog</a>
+            <Link to="/info" className="text-dark text-decoration-none fw-medium">Info/FAQ</Link>
+            <Link to="/catalog" className="text-dark text-decoration-none fw-medium">Catalog</Link>
           </div>
         </div>
         <div className="d-flex gap-2 align-items-center">

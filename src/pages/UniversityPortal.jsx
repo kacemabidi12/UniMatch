@@ -20,7 +20,8 @@ const UniversityPortal = () => {
     const fetchUserOpportunities = async () => {
       try {
         const response = await api.get('/opportunities/user/opportunities');
-        const filtered = response.data.filter(o => o.type === 'research');
+        const opportunities = response.data.opportunities || [];
+        const filtered = opportunities.filter(o => o.type === 'research');
         setResearchPosts(filtered);
       } catch (err) {
         console.error('Failed to fetch opportunities:', err);

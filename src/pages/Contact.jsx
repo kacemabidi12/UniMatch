@@ -13,8 +13,9 @@ const Contact = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    console.log("Contact:", formData);
-    alert("Thank you for contacting UniMatch! We'll get back to you soon.");
+    const mailtoLink = `mailto:kacem.abidi@medtech.tn?subject=UniMatch Contact from ${encodeURIComponent(formData.name)}&body=${encodeURIComponent(`Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`)}`;
+    window.location.href = mailtoLink;
+    alert("Opening your email client to send the message to Kacem Abidi...");
     setFormData({ name: "", email: "", message: "" });
   };
 
@@ -89,7 +90,7 @@ const Contact = () => {
 
                 <div className="mt-4 text-center text-muted small">
                   <div className="d-flex align-items-center justify-content-center gap-2 mb-1">
-                    <Mail size={16} /> support@unimatch.com
+                    <Mail size={16} /> <a href="mailto:kacem.abidi@medtech.tn" className="text-decoration-none text-muted">kacem.abidi@medtech.tn</a>
                   </div>
                   <div className="d-flex align-items-center justify-content-center gap-2 mb-1">
                     <Phone size={16} /> +216 12 345 678

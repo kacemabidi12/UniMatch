@@ -1,6 +1,6 @@
 const User = require('../models/User');
 
-// Get all users (admin only)
+// Get all users
 const getAllUsers = async (req, res, next) => {
   try {
     const users = await User.find().select('-password');
@@ -63,7 +63,7 @@ const updateProfile = async (req, res, next) => {
   }
 };
 
-// Delete user (admin only)
+// Delete user 
 const deleteUser = async (req, res, next) => {
   try {
     const user = await User.findByIdAndDelete(req.params.id);

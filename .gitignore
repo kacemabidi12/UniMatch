@@ -18,6 +18,12 @@
 .env.test.local
 .env.production.local
 
+# Ignore general .env files (use .env.example instead)
+.env
+
+# Ignore backend .env specifically
+/backend/.env
+
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*

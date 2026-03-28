@@ -97,9 +97,10 @@ npm install
 
 Configure `.env`:
 ```env
-MONGODB_URI=mongodb+srv://username:password@cluster...
+# Use `backend/.env.example` as a template and fill in your local values.
+MONGODB_URI=mongodb+srv://<username>:<password>@cluster0.example.mongodb.net/unimatch?retryWrites=true&w=majority
 PORT=5001
-JWT_SECRET=your_secret_key
+JWT_SECRET=replace_with_a_strong_secret
 FRONTEND_URL=http://localhost:3000
 ```
 
@@ -235,9 +236,10 @@ REACT_APP_API_URL=http://localhost:5001/api
 
 ### Backend (.env)
 ```env
-MONGODB_URI=mongodb+srv://...
+# Use `backend/.env.example` and do NOT commit real secrets.
+MONGODB_URI=mongodb+srv://<username>:<password>@cluster0.example.mongodb.net/unimatch?retryWrites=true&w=majority
 PORT=5001
-JWT_SECRET=your_secret_key
+JWT_SECRET=replace_with_a_strong_secret
 FRONTEND_URL=http://localhost:3000
 NODE_ENV=development
 JWT_EXPIRE=7d
